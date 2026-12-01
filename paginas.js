@@ -1,0 +1,1 @@
+const paginas={"aula-actividades": 16, "04-UF0682_Unidad04": 36, "02-UF0682_Unidad02": 35, "aula-3": 90, "01-UF0682_Unidad01": 34, "aula-supostos": 6, "03-UF0682_Unidad03": 35, "aula-4": 35, "aula-1": 67, "aula-2": 109};
